@@ -1,0 +1,34 @@
+{
+  "label": "SYNTHETIC SIMULATION - NOT REAL EXPERIMENT DATA",
+  "seed": 42,
+  "assumptions": {
+    "total_users": 2000,
+    "control_conversion_probability": 0.2,
+    "guided_conversion_probability": 0.28
+  },
+  "control": {
+    "variant": "control",
+    "users": 1000,
+    "conversions": 196,
+    "conversion_rate": 0.196
+  },
+  "guided": {
+    "variant": "guided_onboarding",
+    "users": 1000,
+    "conversions": 255,
+    "conversion_rate": 0.255
+  },
+  "statistics": {
+    "absolute_lift_percentage_points": 5.8999999999999995,
+    "confidence_interval_95": [
+      2.2459848735945274,
+      9.55401512640547
+    ],
+    "z_score": 3.1568433350509038,
+    "p_value": 0.0015950022738364655,
+    "statistically_significant_at_5_percent": true,
+    "warning": "Synthetic data only. Statistical test is illustrative."
+  },
+  "absolute_lift_percentage_points": 5.8999999999999995,
+  "relative_lift_percentage": 30.102040816326525
+}
